@@ -2,51 +2,103 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Will You Be My Valentine?</title>
+  <title>My Valentine</title>
   <style>
     body {
-      font-family: Arial, sans-serif;
-      background: #fff0f5;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(#fff0f5, #ffe4e9);
       text-align: center;
-      padding: 50px;
+      padding: 60px 20px;
+      color: #4a2c2a;
     }
+
     h1 {
       font-size: 3em;
       color: #d6336c;
+      margin-bottom: 10px;
     }
+
+    .heart {
+      font-size: 2.5em;
+    }
+
     p {
-      font-size: 1.3em;
-      max-width: 600px;
-      margin: 20px auto;
+      font-size: 1.25em;
+      max-width: 650px;
+      margin: 25px auto;
+      line-height: 1.6;
     }
+
+    .highlight {
+      color: #d6336c;
+      font-weight: bold;
+    }
+
     button {
+      margin-top: 30px;
       background-color: #ff4d6d;
       color: white;
       border: none;
-      padding: 15px 30px;
+      padding: 16px 34px;
       font-size: 1.2em;
-      border-radius: 10px;
+      border-radius: 30px;
       cursor: pointer;
+      transition: all 0.3s ease;
     }
+
     button:hover {
       background-color: #e63956;
+      transform: scale(1.05);
+    }
+
+    #response {
+      margin-top: 30px;
+      font-size: 1.4em;
+      color: #d6336c;
+      display: none;
+    }
+
+    footer {
+      margin-top: 60px;
+      font-size: 0.95em;
+      opacity: 0.8;
     }
   </style>
 </head>
 <body>
 
-  <h1>Will you be my Valentine? ❤️</h1>
+  <div class="heart">💘</div>
+
+  <h1>Will you be my Valentine?</h1>
 
   <p>
-    You’re coming home soon, and I realized I don’t want to spend Valentine’s Day
-    with anyone else but you.
+    You’re coming home soon, and I’ve been counting the days.
     <br><br>
-    So I wanted to ask you properly — before you even get here.
+    Valentine’s Day is right around the corner, and there’s only
+    <span class="highlight">one person</span> I want to spend it with.
   </p>
 
-  <button onclick="alert('I was really hoping you’d say yes 💕')">
-    Yes, obviously 💘
-  </button>
+  <p>
+    So before you even get here, I wanted to ask you properly —  
+    not over text, not casually, but like this.
+  </p>
+
+  <button onclick="showResponse()">Yes, of course 💕</button>
+
+  <div id="response">
+    I was really hoping you’d say yes.  
+    I can’t wait to have you home ❤️
+  </div>
+
+  <footer>
+    Made with love, just for you
+  </footer>
+
+  <script>
+    function showResponse() {
+      document.getElementById("response").style.display = "block";
+    }
+  </script>
 
 </body>
 </html>
